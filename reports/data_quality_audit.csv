@@ -1,0 +1,8 @@
+Issue,Count
+Missing values,1037
+Duplicate record IDs,240
+Unexpected experiment labels,468
+Invalid binary values,45
+Negative purchase history,55
+Negative spending,32
+Conversion/spending inconsistencies,99
