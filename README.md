@@ -103,7 +103,9 @@ However, the model requires additional validation before it could be used for pr
 
 ## Interactive Tableau Dashboard
 
-**[View ExperimentIQ Dashboard](TABLEAU_PUBLIC_LINK_HERE)**
+
+[View ExperimentIQ Interactive Dashboard](https://public.tableau.com/app/profile/alishba.nosheen/viz/ExperimentIQMarketingExperimentationCustomerUplift/ExperimentIQCampaignPerformance)
+
 
 The dashboard includes:
 
